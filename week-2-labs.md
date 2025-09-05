@@ -1,0 +1,1 @@
+- 9/5, Lab 1-1, I used the ipconfig command and ping command to find my own IP and checked my connection to google.com
